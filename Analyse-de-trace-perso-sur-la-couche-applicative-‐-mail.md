@@ -1,8 +1,6 @@
 
 # Analyse des Protocoles Mail : SMTP, IMAP et POP3
 
----
-
 ## Introduction générale
 
 Les protocoles mail **SMTP**, **IMAP** et **POP3** sont essentiels pour assurer l’envoi et la consultation des e-mails dans un environnement réseau.
